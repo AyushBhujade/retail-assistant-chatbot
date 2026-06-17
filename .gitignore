@@ -1,2 +1,4 @@
 .env
 chatbot
+.vscode
+python=3.10
