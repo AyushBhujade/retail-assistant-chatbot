@@ -1,0 +1,6 @@
+data/
+data_ingestion/
+prompt_template/
+python=3.10/
+.gitignore/
+notebook/
